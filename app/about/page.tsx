@@ -4,7 +4,7 @@ import { AboutPage } from '@/components/about/about-page'
 export const metadata: Metadata = {
     title: 'About Us – Paramount Merchant Navy Institute',
     description:
-        "Meet the expert IMU-CET faculty at Paramount Merchant Navy Institute. 9 dedicated educators, 50,000+ students coached, 80% selection ratio. India's #1 IMU-CET coaching institute.",
+        "Meet the expert IMU-CET faculty at Paramount Merchant Navy Institute. Team of  dedicated educators, 10,000+ students Enrolled, 95% selection ratio. India's #1 IMU-CET coaching institute.",
     keywords: [
         'IMU-CET coaching',
         'Paramount Merchant Navy Institute',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: 'About Us – Paramount Merchant Navy Institute',
         description:
-            "Meet the expert IMU-CET faculty team. 50,000+ students, 80% selection ratio. India's premier maritime coaching institute.",
+            "Meet the expert IMU-CET faculty team. 10,000+ students, 95% selection ratio. India's premier maritime coaching institute.",
         url: 'https://paramountmn.com/about',
         siteName: 'Paramount Merchant Navy Institute',
         images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'About Us – Paramount Merchant Navy Institute',
         description:
-            "Meet the expert IMU-CET faculty. 50,000+ students coached, 95% success rate. India's #1 maritime coaching.",
+            "Meet the expert IMU-CET faculty. 10,000+ students coached, 95% success rate. India's #1 maritime coaching.",
         images: ['/team.png'],
     },
     alternates: {

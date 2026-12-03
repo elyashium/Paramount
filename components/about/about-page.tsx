@@ -114,8 +114,8 @@ function ScrollReveal({ children, className = '' }: { children: React.ReactNode;
 /* ─── Data ───────────────────────────────────────────────────────────── */
 const STATS = [
     { icon: Users, value: 10000, suffix: '+', label: 'Students Enrolled' },
-    { icon: Trophy, value: 80, suffix: '%', label: 'Selection Ratio' },
-    { icon: Users, value: 9, suffix: '+', label: 'Expert Faculty' },
+    { icon: Trophy, value: 95, suffix: '%', label: 'Selection Ratio' },
+    { icon: Users, value: 1,00,000, suffix: '+', label: 'Merchant Navy Community' },
     { icon: Star, value: 8, suffix: '+', label: 'Years of Excellence' },
 ]
 
@@ -217,7 +217,7 @@ const TEACHERS: CardType[] = [
     },
     {
         src: '/teacher8.png',
-        title: 'Malkoot Sir',
+        title: 'Malkeet Sir',
         category: 'General Knowledge | 10+ Years Exp.',
         content: (
             <div className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed space-y-3">
@@ -274,7 +274,7 @@ export function AboutPage() {
                         variants={FADE_UP}
                         className="mt-6 text-lg sm:text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto leading-relaxed"
                     >
-                        Nine expert educators. One singular focus — crack IMU-CET in your{' '}
+                        Expert team of  educators. One singular focus — crack IMU-CET in your{' '}
                         <span className="font-semibold text-gray-900 dark:text-white">very first attempt.</span>
                     </motion.p>
                 </ScrollReveal>

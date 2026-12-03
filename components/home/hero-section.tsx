@@ -127,9 +127,9 @@ const globeMarkers: GlobeMarker[] = [
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const STATS = [
-  { icon: Users, value: 10000, suffix: '+', label: 'Students Enrolled' },
-  { icon: Trophy, value: 80, suffix: '%', label: 'Selection Ratio' },
-  { icon: Users, value: 100000, suffix: '+', label: 'Community' },
+  { icon: Users, value: 10,000, suffix: '+', label: 'Students Enrolled' },
+  { icon: Trophy, value: 95, suffix: '%', label: 'Selection Ratio' },
+  { icon: Users, value: 1,00,000, suffix: '+', label: 'Merchant Navy Community' },
   { icon: GraduationCap, value: 8, suffix: '+', label: 'Years of Excellence' },
 ]
 
@@ -235,7 +235,7 @@ export function HeroSection() {
                 India&apos;s most trusted coaching for{' '}
                 <span className="font-semibold text-gray-900 dark:text-white">IMU-CET</span> — the gateway to Merchant Navy.
                 Expert faculty, proven methodology, and an unmatched{' '}
-                <span className="font-semibold text-[#E8B84B]">80% selection ratio</span>.
+                <span className="font-semibold text-[#E8B84B]">95% selection ratio</span>.
               </motion.p>
             </ScrollReveal>
           </div>

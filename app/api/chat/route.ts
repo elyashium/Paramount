@@ -15,17 +15,12 @@ KNOWLEDGE BASE:
 - Founder & CEO: Aajay S. Rajput
 - Co-Founders: Trushna Kamble (3rd Officer, Seamate) and Abhishek Mehra (3rd Officer, Seamate)
 - Establishment: Since 2019
-- Helpline: +91-9630299049 / +91-9796390723
+- Helpline: +91-9630299049 
 
 2. AVAILABLE COURSES & PRICING
-- ECHO BATCH (IMU-CET 2027, 1 year, specially for droppers): ₹11,999 — starts 15th December 2026
+- ECHO BATCH (IMU-CET 2027, 1 year, 12th + droppers): ₹11,999 — starts 1st December 2026
 - VICTOR BATCH (IMU-CET 2028 + Sponsorship, 2 years, Class 11 + 12 + IMU-CET): ₹20,999 — starts December 2026
-- IMU-CET FOUNDATION 2028: ₹13,999
-- IMU-CET FOUNDATION 2027: ₹9,999
-- IMU-CET 2027 + Sponsorship Combo: ₹6,999
-- IMU-CET 2026 + Sponsorship combo: ₹5,930
-- IMU CET 2026 (CRASH COURSE): ₹4,999
-- SPONSORSHIP preparation: ₹3,388
+
 
 3. ELIGIBILITY CRITERIA
 - Education: 12th PCM with minimum 60% aggregate.
